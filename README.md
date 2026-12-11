@@ -6,7 +6,7 @@ OPMS lets a property owner register, add their properties, see how the yearly pr
 pay it online and download a receipt. The tax office (administrator) verifies properties, sets the tax rates,
 watches payments and downloads a payments report. The municipality used here, "Sample Municipal
 Corporation", is made up for the demo, and so are all names, Property IDs and addresses.
-
+ 
 ## Tech stack
 
 | Part | Used |
